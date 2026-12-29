@@ -1,0 +1,9 @@
+# CyberMindSpace
+
+> Beginner-friendly cybersecurity learning hub for students and everyday internet users.
+
+## Pages
+- [CyberMindSpace: Cybersecurity Basics and Online Safety](https://cybermindspace-mu.vercel.app/): Learn cybersecurity basics, spot common cyber threats and build safer online habits with beginner-friendly guides for students and everyday internet users.
+- [Cybersecurity Blog: Phishing, Passwords and Malware Tips](https://cybermindspace-mu.vercel.app/blog): Read short, beginner-friendly articles on spotting phishing, creating strong passwords and avoiding malware so you can protect your accounts and devices.
+- [Beginner Cybersecurity Guide: Simple Steps to Stay Safe](https://cybermindspace-mu.vercel.app/beginner-guide): A step-by-step beginner guide to cybersecurity: secure your accounts, update devices, back up files, recognise scams and know what to do after an incident.
+- [About CyberMindSpace: A Cybersecurity Learning Hub](https://cybermindspace-mu.vercel.app/about): CyberMindSpace helps students and beginners understand digital safety through clear guides on cyber threats, account protection and responsible online habits.
